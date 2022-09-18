@@ -3,12 +3,12 @@ This is a work in progress, and will be updated as I progress through material r
 https://developer.cisco.com/certification/exam-topic-sp-auto/
 
 ## 1.0 Network Programming Foundation
-- [ ] 1.1 Utilize common version control operations with git (add, clone, push, commit, diff, branching, and merging conflict).
-- [ ] 1.2 Describe characteristics of API styles (REST and RPC).
-- [ ] 1.3 Describe the challenges encountered and patterns used when consuming APIs synchronously and asynchronously.
-- [ ] 1.4 Interpret Python scripts containing data types, functions, classes, conditions, and looping.
-- [ ] 1.5 Describe the benefits of Python virtual environments.
-- [ ] 1.6 Explain the benefits of using network configuration tools such as Ansible and Puppet for automating IOS XE or IOS XR platforms.
+- [x] 1.1 Utilize common version control operations with git (add, clone, push, commit, diff, branching, and merging conflict).
+- [x] 1.2 Describe characteristics of API styles (REST and RPC).
+- [x] 1.3 Describe the challenges encountered and patterns used when consuming APIs synchronously and asynchronously.
+- [x] 1.4 Interpret Python scripts containing data types, functions, classes, conditions, and looping.
+- [x] 1.5 Describe the benefits of Python virtual environments.
+- [x] 1.6 Explain the benefits of using network configuration tools such as Ansible and Puppet for automating IOS XE or IOS XR platforms.
 
 ## 2.0 Automation APIs and Protocols
 - [ ] 2.1 Describe the characteristics and use of YANG Data Models (OpenConfig, IETF, and Vendor)
