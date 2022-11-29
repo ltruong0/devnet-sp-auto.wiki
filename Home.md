@@ -11,7 +11,7 @@ https://developer.cisco.com/certification/exam-topic-sp-auto/
 - [x] 1.6 Explain the benefits of using network configuration tools such as `Ansible` and `Puppet` for automating `IOS XE` or `IOS XR` platforms.
 
 ## 2.0 Automation APIs and Protocols
-- [ ] 2.1 Describe the characteristics and use of `YANG` Data Models (`OpenConfig`, `IETF`, and Vendor)
+- [x] 2.1 Describe the characteristics and use of `YANG` Data Models (`OpenConfig`, `IETF`, and Vendor)
 - [ ] 2.2 Describe common `HTTP` authentication mechanisms (basic, token, and oauth)
 - [ ] 2.3 Compare common data types (`JSON`, `XML`, `YAML`, `plain` text, `gRPC`, and `protobuf`)
 - [x] 2.4 Identify the `JSON` instance based on a `YANG` model
