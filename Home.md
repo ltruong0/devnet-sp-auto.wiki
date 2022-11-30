@@ -22,7 +22,7 @@ https://developer.cisco.com/certification/exam-topic-sp-auto/
 - [x] 2.9 Compare the `NETCONF` datastores
 
 ## 3.0 Network Device Programmability
-- [ ] 3.1 Deploy device configuration and validate operational state using `ncclient`
+- [x] 3.1 Deploy device configuration and validate operational state using `ncclient`
 - [ ] 3.2 Construct a Python script using `NETCONF` with YDK
 - [ ] 3.3 Deploy device configuration and validate operational state using `NetMiko`
 - [ ] 3.4 Deploy device configuration and validate operational state using `Ansible` playbooks
